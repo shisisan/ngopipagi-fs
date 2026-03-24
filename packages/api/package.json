@@ -1,0 +1,31 @@
+{
+  "name": "@ngopipagi-fs/api",
+  "type": "module",
+  "exports": {
+    ".": {
+      "default": "./src/index.ts"
+    },
+    "./*": {
+      "default": "./src/*.ts"
+    }
+  },
+  "scripts": {},
+  "dependencies": {
+    "@ngopipagi-fs/auth": "workspace:*",
+    "@ngopipagi-fs/db": "workspace:*",
+    "@ngopipagi-fs/env": "workspace:*",
+    "@orpc/client": "catalog:",
+    "@orpc/openapi": "catalog:",
+    "@orpc/server": "catalog:",
+    "@orpc/zod": "catalog:",
+    "@types/pg": "catalog:",
+    "dotenv": "catalog:",
+    "drizzle-orm": "catalog:",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@ngopipagi-fs/config": "workspace:*",
+    "hono": "catalog:",
+    "typescript": "^5"
+  }
+}

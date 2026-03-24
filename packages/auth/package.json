@@ -1,0 +1,24 @@
+{
+  "name": "@ngopipagi-fs/auth",
+  "type": "module",
+  "exports": {
+    ".": {
+      "default": "./src/index.ts"
+    },
+    "./*": {
+      "default": "./src/*.ts"
+    }
+  },
+  "scripts": {},
+  "dependencies": {
+    "@ngopipagi-fs/db": "workspace:*",
+    "@ngopipagi-fs/env": "workspace:*",
+    "better-auth": "catalog:",
+    "dotenv": "catalog:",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@ngopipagi-fs/config": "workspace:*",
+    "typescript": "^5"
+  }
+}
